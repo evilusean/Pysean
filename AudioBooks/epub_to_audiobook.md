@@ -24,3 +24,7 @@ Because the AUR package environment requires specific parsing, audio manipulatio
 With the virtual environment active and all dependencies satisfied, execute the conversion tool pointing to your EPUB file, output folder, and desired chapter range:
 
 epub_to_audiobook "/home/archsean/Downloads/Books/Tesla Inventor of the Electrical Age (W. Bernard Carlson) (z-library.sk, 1lib.sk, z-lib.sk).epub" "/home/archsean/Downloads/Audiobooks" --tts edge
+
+5. If Outdated Microsoft TTS 
+Run this to update :
+'/home/archsean/venv/bin/python3 -m pip install --upgrade edge-tts'
