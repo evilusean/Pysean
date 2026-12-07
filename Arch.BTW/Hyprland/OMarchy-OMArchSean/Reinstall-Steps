@@ -147,6 +147,7 @@ sudo pacman -S telegram-desktop # still need to make an account, also 'comped' s
 sudo pacman -S element-desktop 
 sudo pacman -S okular
 sudo pacman -S gimp
+sudo pacman -S vlc
 
 - install yay packages
 yay -S github-desktop-bin --noconfirm
